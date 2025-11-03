@@ -289,85 +289,97 @@ section {
   margin: 0 auto;
 }
 
-/* Skills Section */
-.skills-grid {
+/* Skills Section - Compact Merged Version */
+.skills-grid-compact {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap: 40px;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 24px;
+  margin-bottom: 60px;
 }
 
-.skill-category {
+.skill-category-compact {
   background: rgba(13, 27, 42, 0.5);
-  padding: 30px;
+  padding: 20px;
   border-radius: 8px;
   border: 1px solid rgba(0, 255, 209, 0.2);
   transition: all 0.3s ease;
 }
 
-.skill-category:hover {
+.skill-category-compact:hover {
   border-color: rgba(0, 255, 209, 0.5);
   box-shadow: 0 0 20px rgba(0, 255, 209, 0.2);
   transform: translateY(-5px);
 }
 
-.category-title {
-  font-size: 20px;
+.category-title-compact {
+  font-size: 16px;
   font-weight: 600;
   color: #00FFD1;
-  margin-bottom: 20px;
+  margin-bottom: 12px;
+  text-align: center;
 }
 
-.skill-items {
+.skill-badges {
   display: flex;
-  flex-direction: column;
-  gap: 12px;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
 }
 
-.skill-card {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  padding: 12px;
+.skill-badge-item {
   background: rgba(0, 0, 0, 0.3);
-  border-radius: 4px;
+  color: rgba(255, 255, 255, 0.9);
+  border: 1px solid rgba(0, 255, 209, 0.3);
+  font-size: 13px;
+  padding: 6px 12px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
   transition: all 0.3s ease;
+  cursor: pointer;
 }
 
-.skill-card:hover {
+.skill-badge-item:hover {
   background: rgba(0, 255, 209, 0.1);
-  transform: translateX(5px);
+  color: #00FFD1;
+  border-color: #00FFD1;
+  transform: translateY(-2px);
 }
 
-.skill-icon {
+.skill-badge-icon {
   color: #00FFD1;
 }
 
-.skill-name {
-  font-size: 16px;
-  color: rgba(255, 255, 255, 0.9);
+.featured-stack {
+  text-align: center;
+  margin-top: 40px;
+  padding-top: 40px;
+  border-top: 1px solid rgba(0, 255, 209, 0.2);
 }
 
-/* Tech Stack */
-.techstack-section {
-  background: rgba(10, 15, 36, 0.3);
+.featured-title {
+  font-size: 22px;
+  font-weight: 600;
+  color: #FFFFFF;
+  margin-bottom: 24px;
 }
 
 .tech-logos {
   display: flex;
   justify-content: center;
   flex-wrap: wrap;
-  gap: 20px;
+  gap: 16px;
 }
 
-.tech-badge {
+.tech-badge-featured {
   transition: transform 0.3s ease;
 }
 
-.tech-badge:hover {
-  transform: scale(1.1) rotate(5deg);
+.tech-badge-featured:hover {
+  transform: scale(1.15) rotate(5deg);
 }
 
-.tech-badge-item {
+.tech-badge-item-large {
   font-size: 16px;
   padding: 12px 24px;
   background: rgba(0, 255, 209, 0.1);
@@ -375,11 +387,12 @@ section {
   color: #00FFD1;
   cursor: pointer;
   transition: all 0.3s ease;
+  font-weight: 600;
 }
 
-.tech-badge-item:hover {
+.tech-badge-item-large:hover {
   background: rgba(0, 255, 209, 0.2);
-  box-shadow: 0 0 15px rgba(0, 255, 209, 0.3);
+  box-shadow: 0 0 20px rgba(0, 255, 209, 0.4);
 }
 
 /* Experience Section */
