@@ -177,42 +177,41 @@ const Home = () => {
         </div>
       </section>
 
-      {/* Technical Skills */}
+      {/* Technical Skills & Tech Stack */}
       <section id="skills" className="skills-section">
         <div className="section-content">
-          <h2 className="section-title">Technical Skills</h2>
+          <h2 className="section-title">Technical Skills & Stack</h2>
           <div className="glow-divider"></div>
-          <div className="skills-grid">
+          
+          {/* Core Skills by Category */}
+          <div className="skills-grid-compact">
             {['Languages', 'Frameworks', 'Databases', 'Data Tools', 'Cloud'].map(category => (
-              <div key={category} className="skill-category">
-                <h3 className="category-title">{category}</h3>
-                <div className="skill-items">
+              <div key={category} className="skill-category-compact">
+                <h3 className="category-title-compact">{category}</h3>
+                <div className="skill-badges">
                   {skills.filter(s => s.category === category).map((skill, idx) => (
-                    <div key={idx} className="skill-card">
-                      <skill.icon size={24} className="skill-icon" />
-                      <span className="skill-name">{skill.name}</span>
-                    </div>
+                    <Badge key={idx} variant="outline" className="skill-badge-item">
+                      <skill.icon size={16} className="skill-badge-icon" />
+                      {skill.name}
+                    </Badge>
                   ))}
                 </div>
               </div>
             ))}
           </div>
-        </div>
-      </section>
 
-      {/* Tech Stack Showcase */}
-      <section className="techstack-section">
-        <div className="section-content">
-          <h2 className="section-title">Tech Stack</h2>
-          <div className="glow-divider"></div>
-          <div className="tech-logos">
-            {techStack.map((tech, idx) => (
-              <div key={idx} className="tech-badge">
-                <Badge variant="outline" className="tech-badge-item">
-                  {tech.name}
-                </Badge>
-              </div>
-            ))}
+          {/* Featured Tech Stack */}
+          <div className="featured-stack">
+            <h3 className="featured-title">Featured Technologies</h3>
+            <div className="tech-logos">
+              {techStack.map((tech, idx) => (
+                <div key={idx} className="tech-badge-featured">
+                  <Badge variant="outline" className="tech-badge-item-large">
+                    {tech.name}
+                  </Badge>
+                </div>
+              ))}
+            </div>
           </div>
         </div>
       </section>
