@@ -122,6 +122,13 @@ const Home = () => {
       {/* Hero Section */}
       <section className="hero-section">
         <div className="hero-content">
+          <div className="profile-picture-container">
+            <img 
+              src="/profile.jpg" 
+              alt="Naldo Natanael" 
+              className="profile-picture"
+            />
+          </div>
           <div className="hero-badge">
             <MapPin size={16} />
             <span>Jakarta, Indonesia</span>
